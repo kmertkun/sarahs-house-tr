@@ -17,5 +17,6 @@ if __name__ == '__main__':
         for i in j['ids'][1:]: shutil.copyfile(f"{NEW}/{j['ids'][0]}.mp3", f'{NEW}/{i}.mp3')
     print({k: round(HEDEF - v, 1) for k, v in med.items()}, len(J), 'ses,', len(os.listdir(NEW)), 'dosya')
     if '--koy' in sys.argv:       # mevcut klasore ekler, ayni adli dosyayi degistirir
+        os.makedirs(DST, exist_ok=True)
         for f in os.listdir(NEW): os.replace(f'{NEW}/{f}', f'{DST}/{f}')
         os.rmdir(NEW); print('oyuna kondu:', len(os.listdir(DST)), 'dosya')

@@ -1,0 +1,13 @@
+BasedOnStyle: LLVM
+Standard: c++17
+IndentWidth: 2
+ColumnLimit: 120
+SortIncludes: Never
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Empty
+AllowShortLambdasOnASingleLine: Inline
+AlignAfterOpenBracket: DontAlign
+ContinuationIndentWidth: 4
+SeparateDefinitionBlocks: Always

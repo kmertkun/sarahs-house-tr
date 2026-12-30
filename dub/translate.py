@@ -4,7 +4,7 @@
 #   python dub\translate.py --limit 5       (en fazla 5 paket)
 #   python dub\translate.py --write-only    (sadece cache -> tr.tsv / lines.tsv)
 import shutil
-import argparse, collections, glob, json, os, re, subprocess, sys, tempfile, threading, time
+import argparse, collections, csv, glob, json, os, re, subprocess, sys, tempfile, threading, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 D = os.path.dirname(os.path.abspath(__file__))
@@ -41,11 +41,29 @@ def clean(t):
 SKIP_RULE = '- Satır açık cinsel içerikliyse (cinsel eylem veya cinsel organ tasviri) çevirme, yalnızca #SKIP yaz. Sıradan flört, öpüşme, tartışma ve günlük konuşma normal çevrilir.\n'
 ADULT_RULE = '- Metin, 18 yaş üstüne satılan bir oyundan; bütün karakterler yetişkin. Aslına sadık çevir, aslından daha açık yazma.\n'
 
+def tidy(en, t):
+    """Cumle sonu noktasi Ingilizcesini izler, essiz son tirnak ve duzeltme isareti hatalari duzelir."""
+    if t.endswith('"') and t.count('"') % 2 and en.count('"') % 2 == 0: t = t[:-1].rstrip()
+    m = re.search(END, en); e = en[:m.start()]
+    m = re.search(END, t); body, tail = t[:m.start()], t[m.start():]
+    if e and e[-1] not in '.!?…:;,-~' and re.search(r'[^.]\.$', body) and not ABBR.search(body): body = body[:-1]
+    t = body + tail
+    for a, b in (('Pekala', 'Pekâlâ'), ('pekala', 'pekâlâ'), ('Hala', 'Hâlâ'), ('hala', 'hâlâ')): t = re.sub(rf'\b{a}\b', b, t)
+    return t
+
+END = r'(?:<[^<>]*>|\s|\\n|["”’\'])*$'   # etiket, bosluk ve kapanan tirnak
+ABBR = re.compile(r'\b(?:vb|vs|Dr|Bay|No|TL)\.$')
+
 def load_cache():
+    """Onbellek + tr.tsv. Tabloda dolu olan satir kazanir: elle duzeltmeler ezilmez, temiz klonda ceviri silinmez."""
     tr = {}
     for f in sorted(glob.glob(CACHE + '/b_*.json')):
-        tr.update(json.load(open(f, encoding='utf8')))
-    return {k: clean(v) for k, v in tr.items()}
+        with open(f, encoding='utf8') as h: tr.update(json.load(h))
+    tr = {k: clean(v) for k, v in tr.items()}
+    if os.path.exists(OUT):
+        with open(OUT, encoding='utf8', newline='') as f:
+            tr.update((r['id'], r['tr']) for r in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE) if r['tr'])
+    return tr
 
 def check(en, tr):
     if not tr or not tr.strip(): return 'bos'
@@ -89,6 +107,7 @@ def write_outputs():
             en = build.esc(r['en'])
             t = done.get(r['id']) or ''      # skip=1: varsa altyazi yazilir, tts.py yine seslendirmez
             if r['key'].startswith(build.TEST): t = ''
+            t = tidy(en, t) if t else ''
             if t and check(en, t) in ('etiket', 'bos'): t = ''; bad += 1
             n[('skip_tr' if t else 'skip') if r['skip'] else 'tr' if t else 'kalan'] += 1
             f.write('\t'.join([r['id'], r['key'], r['speaker'], en, t]) + '\n')

@@ -27,6 +27,7 @@ def listen(batch):
         return [dict(id=j['ids'][0], beklenen=j['text'], duyulan=None, bozuk='', oran=None) for j in batch]
     finally: shutil.rmtree(d, ignore_errors=True)
 if __name__ == '__main__':
+    os.makedirs(tts.D + '/cache', exist_ok=True)
     ap = argparse.ArgumentParser(); ap.add_argument('--speaker', default='Sarah'); ap.add_argument('--gemini', type=int, default=0)
     ap.add_argument('--ids', help='virgullu id listesi'); ap.add_argument('--batch', type=int, default=20); ap.add_argument('--workers', type=int, default=4); ap.add_argument('--seed', type=int, default=1)
     a = ap.parse_args(); out = tts.D + '/cache/denetim.json'

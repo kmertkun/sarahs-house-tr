@@ -4,11 +4,11 @@
 
 | Karakter | Ses | Sesli / toplam | Kalan kredi (yaklaşık) | Not |
 |---|---|---|---|---|
-| Player | Alp | 0 / 3263 | 19225 | bilerek sessiz, 176 replik üretildi ama oyuna konmadı (dub/ham_player) |
+| Player | Alp | 0 / 3263 | 19185 | bilerek sessiz, 176 replik üretildi ama oyuna konmadı (dub/ham_player) |
 | Sarah | Bade | 2771 / 2820 | 0 | bitti |
 | Lucy | Gözde | 953 / 961 | 0 | bitti |
 | Mia | Miren | 777 / 797 | 0 | bitti |
-| Benjamin | Orhan | 0 / 594 | 3077 | bilerek sessiz |
+| Benjamin | Orhan | 0 / 594 | 3067 | bilerek sessiz |
 | Lisa | Aylin | 436 / 441 | 0 | bitti |
 | Olivia | Ece | 196 / 199 | 0 | bitti |
 | Sophie | Duygu C | 134 / 135 | 0 | bitti |

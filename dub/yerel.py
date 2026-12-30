@@ -16,6 +16,7 @@ def one(j):
     return dict(id=j['ids'][0], sp=j['speaker'], text=j['text'], n=n, sure=round(len(x) / 16000, 2), konusma=round((v[-1] - v[0] + 1) * .02, 2), son=round(len(x) / 16000 - v[-1] * .02, 2),
                 bosluk=round(gap, 2), rms=round(float(10 * np.log10((10 ** (seg / 10)).mean())), 1), tepe=round(float(20 * np.log10(abs(x).max() + 1e-9)), 1))
 if __name__ == '__main__':
+    os.makedirs(tts.D + '/cache', exist_ok=True)
     WHO = os.environ.get('DUB_WHO', 'Sarah')
     J = [j for j in tts.jobs(WHO) if tts.exists(j['ids'][0])]; t = time.time()
     with ThreadPoolExecutor(6) as ex: R = list(ex.map(one, J))
