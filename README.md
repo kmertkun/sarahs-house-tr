@@ -25,4 +25,8 @@ Sahne atlamak hikâye sırasını bozabilir. Atlamadan önce kaydet.
 | `sarahs-house-win/TRMod/tr.tsv` | Çeviri tablosu |
 | `dub/` | Çeviri ve dublaj betikleri, ses listesi |
 
-Ses dosyaları depoda değil, Releases'taki zip'in içindedir. Oyunun ve metinlerinin hakları geliştiricisine aittir.
+Ses dosyaları depoda değil, Releases'taki zip'in içindedir.
+
+## Lisans
+
+Bu depodaki kod [MIT](LICENSE) lisanslıdır. Oyunun kendisi, özgün metinleri ve karakterleri bu lisansa dahil değildir, hakları geliştiricisine aittir. Ses dosyaları ElevenLabs ile üretildi, onlar da MIT kapsamında değildir.
