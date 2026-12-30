@@ -1,0 +1,21 @@
+# Yalnizca asagida acilanlar yuklenir. Oyunun kendisi, kayitlar ve log'lar asla.
+/*
+!/.gitignore
+!/README.md
+!/KALDIGIM_YER.md
+!/mod/
+/mod/*
+!/mod/src/
+!/mod/*.bat
+!/mod/README.md
+!/dub/
+/dub/*
+!/dub/*.py
+!/dub/voices.json
+!/dub/speakers.json
+!/dub/lines.tsv
+!/sarahs-house-win/
+/sarahs-house-win/*
+!/sarahs-house-win/TRMod/
+/sarahs-house-win/TRMod/*
+!/sarahs-house-win/TRMod/tr.tsv

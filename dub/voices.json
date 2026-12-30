@@ -1,0 +1,116 @@
+{
+ "Player": {
+  "voice_id": "QKYtglm8EuIgEe3ZmvUj",
+  "name": "Alp",
+  "settings": {
+   "stability": 0.5
+  },
+  "model": "eleven_v4_turbo"
+ },
+ "Sarah": {
+  "voice_id": "yLicw52DLpAN2Snhr13z",
+  "name": "Bade",
+  "model": "eleven_v4_turbo",
+  "settings": {
+   "stability": 0.5
+  }
+ },
+ "Lucy": {
+  "voice_id": "rtnDjO8siSxeTEeTVczO",
+  "name": "Gözde",
+  "settings": {
+   "stability": 0.5
+  },
+  "model": "eleven_v4_turbo"
+ },
+ "Mia": {
+  "voice_id": "Nrelr6S9zIOMdQDRRk7Z",
+  "name": "Miren",
+  "settings": {
+   "stability": 0.5
+  },
+  "model": "eleven_v4_turbo"
+ },
+ "Benjamin": {
+  "voice_id": "y6X1mFgtBqHFtQwrOezf",
+  "name": "Orhan",
+  "settings": {
+   "stability": 0.42,
+   "similarity_boost": 0.8,
+   "style": 0,
+   "speed": 1.0
+  }
+ },
+ "Lisa": {
+  "voice_id": "XhrBZYWm5eJXPpF6Jd9o",
+  "name": "Aylin",
+  "settings": {
+   "stability": 0.5
+  },
+  "model": "eleven_v4_turbo"
+ },
+ "Olivia": {
+  "voice_id": "5MSp7yE6sGgawegWrMgt",
+  "name": "Ece",
+  "settings": {
+   "stability": 0.5
+  },
+  "model": "eleven_v4_turbo"
+ },
+ "Sophie": {
+  "voice_id": "Rnbz9MZgX4nkmTzXgezp",
+  "name": "Duygu C",
+  "settings": {
+   "stability": 0.5
+  },
+  "model": "eleven_v4_turbo"
+ },
+ "Emma": {
+  "voice_id": "LvFxTamtOiqhqMaPwk9Z",
+  "name": "Kardelen",
+  "settings": {
+   "stability": 0.5
+  },
+  "model": "eleven_v4_turbo"
+ },
+ "GM": {
+  "voice_id": "MuOq11XzQTthwLhmGZ2V",
+  "name": "Nihat",
+  "settings": {
+   "stability": 0.5
+  },
+  "model": "eleven_v4_turbo"
+ },
+ "Granny": {
+  "voice_id": "5Sv4oz4UmgctrUXTqWne",
+  "name": "Ayla",
+  "settings": {
+   "stability": 0.5
+  },
+  "model": "eleven_v4_turbo"
+ },
+ "Max": {
+  "voice_id": "nhdKQlPtAiGaPMemdVVb",
+  "name": "Efe",
+  "settings": {
+   "stability": 0.5
+  },
+  "model": "eleven_v4_turbo"
+ },
+ "default_female": {
+  "voice_id": "4XumGDZjxmgp3U7xXaul",
+  "name": "Gamze Baykan",
+  "settings": {
+   "stability": 0.5
+  },
+  "model": "eleven_v4_turbo"
+ },
+ "default_male": {
+  "voice_id": "UZfpTmsEg4kOu9LAEgHd",
+  "name": "Hakan",
+  "settings": {
+   "stability": 0.5
+  },
+  "model": "eleven_v4_turbo"
+ }
+}

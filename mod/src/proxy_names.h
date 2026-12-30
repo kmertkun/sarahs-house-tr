@@ -1,0 +1,20 @@
+#pragma once
+static const char* const kProxyNames[] = {
+  "GetFileVersionInfoA",
+  "GetFileVersionInfoByHandle",
+  "GetFileVersionInfoExA",
+  "GetFileVersionInfoExW",
+  "GetFileVersionInfoSizeA",
+  "GetFileVersionInfoSizeExA",
+  "GetFileVersionInfoSizeExW",
+  "GetFileVersionInfoSizeW",
+  "GetFileVersionInfoW",
+  "VerFindFileA",
+  "VerFindFileW",
+  "VerInstallFileA",
+  "VerInstallFileW",
+  "VerLanguageNameA",
+  "VerLanguageNameW",
+  "VerQueryValueA",
+  "VerQueryValueW",
+};

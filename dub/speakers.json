@@ -1,0 +1,361 @@
+{
+ "Player": {
+  "lines": 4770,
+  "chars": 139905,
+  "dialog_lines": 3777,
+  "dialog_chars": 123599,
+  "voiced_lines": 3387,
+  "voiced_chars": 111719,
+  "samples": [
+   "Maybe take one more nap to pass the time",
+   "Make yourself comfortable then...",
+   "\"She's talking about our kiss?\"",
+   "Why don't you help her around the house then?",
+   "Alright... I guess I better leave you alone"
+  ]
+ },
+ "Sarah": {
+  "lines": 3593,
+  "chars": 80059,
+  "dialog_lines": 3553,
+  "dialog_chars": 79234,
+  "voiced_lines": 3143,
+  "voiced_chars": 71517,
+  "samples": [
+   "Look at you, you have grown so much",
+   "I shouldn't have talked so much about Benjamin",
+   "Or do you have a date with someone else?",
+   "You really think sex will fix all the problems?",
+   "Sooo... are you just going to stand there?"
+  ]
+ },
+ "Lucy": {
+  "lines": 1147,
+  "chars": 26798,
+  "dialog_lines": 1138,
+  "dialog_chars": 26704,
+  "voiced_lines": 1004,
+  "voiced_chars": 24334,
+  "samples": [
+   "You’ve also become a smooth talker, huh?",
+   "And I certainly don’t need an old man to tell me whether I can or cannot",
+   "Just because you helped me sneak out once...",
+   "We should definetelly do it again sometime",
+   "But I'm still kinda angry with you"
+  ]
+ },
+ "Mia": {
+  "lines": 872,
+  "chars": 18788,
+  "dialog_lines": 867,
+  "dialog_chars": 18684,
+  "voiced_lines": 831,
+  "voiced_chars": 18156,
+  "samples": [
+   "How are you, Mrs. Williams? How is your husband?",
+   "It all happened like a... minute ago",
+   "And what the hell are you doing, Lisa?",
+   "Basically, it means the shift runs from morning until noon",
+   "And everyone knew each other anyway"
+  ]
+ },
+ "Benjamin": {
+  "lines": 648,
+  "chars": 17058,
+  "dialog_lines": 648,
+  "dialog_chars": 17058,
+  "voiced_lines": 629,
+  "voiced_chars": 16673,
+  "samples": [
+   "I guess 'little man' isn’t quite the right term anymore?",
+   "Like finding a job for example?",
+   "What is wrong with you, Sarah?",
+   "And I get your point of view... I was exactly like you when I was young",
+   "Maybe we could go for a walk or something"
+  ]
+ },
+ "Lisa": {
+  "lines": 514,
+  "chars": 10321,
+  "dialog_lines": 504,
+  "dialog_chars": 10121,
+  "voiced_lines": 504,
+  "voiced_chars": 10121,
+  "samples": [
+   "The food smells delicious, as always, Mom",
+   "This is the first DnD AI gamemaster",
+   "Oh... I don't think you were passed out at all",
+   "That’s because Mom’s been painting again",
+   "It's a pretty weird confession"
+  ]
+ },
+ "Olivia": {
+  "lines": 201,
+  "chars": 4579,
+  "dialog_lines": 201,
+  "dialog_chars": 4579,
+  "voiced_lines": 201,
+  "voiced_chars": 4579,
+  "samples": [
+   "How about we find somewhere a bit more private?",
+   "Only when I need a good excuse to trap someone in a small room",
+   "Do you know each other or something?",
+   "Wanna see a secret place? It’s really nice",
+   "Don’t wanna waste too much time"
+  ]
+ },
+ "Sophie": {
+  "lines": 142,
+  "chars": 3583,
+  "dialog_lines": 142,
+  "dialog_chars": 3583,
+  "voiced_lines": 138,
+  "voiced_chars": 3454,
+  "samples": [
+   "Can’t wait to see you both at the party!",
+   "I’ll be all the distraction he needs",
+   "Well... it definitely didn’t look like that at the gym",
+   "especially when Olivia's around",
+   "Don't try fool yourself, @{player}"
+  ]
+ },
+ "AVoice": {
+  "lines": 61,
+  "chars": 3479,
+  "dialog_lines": 61,
+  "dialog_chars": 3479,
+  "voiced_lines": 0,
+  "voiced_chars": 0,
+  "samples": []
+ },
+ "Emma": {
+  "lines": 57,
+  "chars": 2227,
+  "dialog_lines": 50,
+  "dialog_chars": 2057,
+  "voiced_lines": 50,
+  "voiced_chars": 2057,
+  "samples": [
+   "Don’t forget to text me when you arrive at Sarah’s place",
+   "You missed the first three calls, so I’d already imagined the worst...",
+   "No matter how old they are, hee-hee",
+   "We need money and since your dad...",
+   "Most of the time, she’s alone at home and would appreciate the company anyway"
+  ]
+ },
+ "GM": {
+  "lines": 42,
+  "chars": 2292,
+  "dialog_lines": 42,
+  "dialog_chars": 2292,
+  "voiced_lines": 42,
+  "voiced_chars": 2292,
+  "samples": [
+   "Welcome to the character creation menu, player",
+   "You don't remember much, but you know you weren't alone",
+   "Yet you don't remember leaving it here… or ever being here at all",
+   "After reading some of the books...",
+   "To survive, a special herbal mixture must be taken within seven days."
+  ]
+ },
+ "Granny": {
+  "lines": 31,
+  "chars": 1174,
+  "dialog_lines": 31,
+  "dialog_chars": 1174,
+  "voiced_lines": 31,
+  "voiced_chars": 1174,
+  "samples": [
+   "Oh, flowers are always a good way of saying sorry, dear",
+   "Well now, her being angry tells me something about your girl…",
+   "Sounds like she keeps you on your toes, am I right?",
+   "I’ve got just the flower you need, dear",
+   "Tell me about your girl, how is she, dear?"
+  ]
+ },
+ "Max": {
+  "lines": 28,
+  "chars": 661,
+  "dialog_lines": 28,
+  "dialog_chars": 661,
+  "voiced_lines": 28,
+  "voiced_chars": 661,
+  "samples": [
+   "What the hell are you doing here?",
+   "Not even a week and you're already with a new guy?",
+   "Come on—we need to talk. <shake>Now!",
+   "Didn’t you get enough last time?",
+   "I need to talk to my girlfriend"
+  ]
+ },
+ "Bully": {
+  "lines": 20,
+  "chars": 649,
+  "dialog_lines": 20,
+  "dialog_chars": 649,
+  "voiced_lines": 20,
+  "voiced_chars": 649,
+  "samples": [
+   "Plenty of time for talking later…",
+   "I’m sorry, bro, but it looks like it’s stuck",
+   "We’ll just let Max and Lucy have a little chat",
+   "That bitch is gonna get what she deserves, haha",
+   "Can’t wait to kick your loser ass"
+  ]
+ },
+ "LastSpoken": {
+  "lines": 20,
+  "chars": 450,
+  "dialog_lines": 20,
+  "dialog_chars": 450,
+  "voiced_lines": 20,
+  "voiced_chars": 450,
+  "samples": [
+   "Ok... why don't you make an order and try to guess what I like?",
+   "This way, it’s more interesting",
+   "you order a drink and something to go with it",
+   "like a snack, or maybe a dessert",
+   "I’d like to have something sweet with my drink"
+  ]
+ },
+ "Narrator": {
+  "lines": 17,
+  "chars": 1100,
+  "dialog_lines": 17,
+  "dialog_chars": 1100,
+  "voiced_lines": 17,
+  "voiced_chars": 1100,
+  "samples": [
+   "While resting on the bed, you close your eyes for a little",
+   "A natural urge forces you to open your eyes and go to the restroom",
+   "But somehow, the desired feeling of relief is not coming to your body...",
+   "After standing in front of the toilet for about a minute now, you feel that the urge to urinate hasn't disappeared...",
+   "You and Sarah made small talk for the rest of the drive to the grocery store"
+  ]
+ },
+ "dnd": {
+  "lines": 14,
+  "chars": 325,
+  "dialog_lines": 14,
+  "dialog_chars": 325,
+  "voiced_lines": 14,
+  "voiced_chars": 325,
+  "samples": [
+   "Please install and select a story to play",
+   "You gotta install the story you wanna play first",
+   "Checking for installed scenario...",
+   "Found scenario 'Blossom of Forbidden Desire'"
+  ]
+ },
+ "Unknown": {
+  "lines": 10,
+  "chars": 253,
+  "dialog_lines": 10,
+  "dialog_chars": 253,
+  "voiced_lines": 9,
+  "voiced_chars": 241,
+  "samples": [
+   "Finally... *clears throat* ... I mean... yes of course",
+   "We're searching for new people",
+   "Come to the store tomorrow morning. I'll tell somebody about you"
+  ]
+ },
+ "CaveVoice": {
+  "lines": 10,
+  "chars": 409,
+  "dialog_lines": 10,
+  "dialog_chars": 409,
+  "voiced_lines": 10,
+  "voiced_chars": 409,
+  "samples": [
+   "<shake>How dare you steal from me!?",
+   "I let you into my cave so you could witness its beauty",
+   "...and yet you chose to steal from it",
+   "Your greed will be your downfall",
+   "I'll bury you alongside your stolen treasure"
+  ]
+ },
+ "Guy": {
+  "lines": 8,
+  "chars": 171,
+  "dialog_lines": 8,
+  "dialog_chars": 171,
+  "voiced_lines": 8,
+  "voiced_chars": 171,
+  "samples": [
+   "<shake>But you let all my other friends in!!!"
+  ]
+ },
+ "Receptionist": {
+  "lines": 4,
+  "chars": 76,
+  "dialog_lines": 4,
+  "dialog_chars": 76,
+  "voiced_lines": 4,
+  "voiced_chars": 76,
+  "samples": [
+   "Second floor, Room 102",
+   "Have a nice stay",
+   "Second floor, Room 102",
+   "Have a nice stay"
+  ]
+ },
+ "PoopingGuy": {
+  "lines": 2,
+  "chars": 60,
+  "dialog_lines": 2,
+  "dialog_chars": 60,
+  "voiced_lines": 2,
+  "voiced_chars": 60,
+  "samples": [
+   "Can’t even take a shit in peace!"
+  ]
+ },
+ "SYSTEM": {
+  "lines": 2,
+  "chars": 84,
+  "dialog_lines": 2,
+  "dialog_chars": 84,
+  "voiced_lines": 2,
+  "voiced_chars": 84,
+  "samples": [
+   "THIS DATE HAS NOT BEEN FINISHED IN THIS UPDATE",
+   "IT WILL BE FINISHED IN THE NEXT UPDATE"
+  ]
+ },
+ "Boss": {
+  "lines": 1,
+  "chars": 31,
+  "dialog_lines": 1,
+  "dialog_chars": 31,
+  "voiced_lines": 1,
+  "voiced_chars": 31,
+  "samples": [
+   "Welcome to the team, @{player}!"
+  ]
+ },
+ "DEV": {
+  "lines": 1,
+  "chars": 84,
+  "dialog_lines": 1,
+  "dialog_chars": 84,
+  "voiced_lines": 1,
+  "voiced_chars": 84,
+  "samples": [
+   "THE DATING PART OF THE GAME WILL BE IMPLEMENTED IN THE LATER PART OF THE DEVELOPMENT"
+  ]
+ },
+ "Init": {
+  "lines": 3,
+  "chars": 20,
+  "dialog_lines": 0,
+  "dialog_chars": 0,
+  "voiced_lines": 0,
+  "voiced_chars": 0,
+  "samples": [
+   ".  .  .",
+   ". . .",
+   "Hello <3"
+  ]
+ }
+}
